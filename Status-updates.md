@@ -1,3 +1,8 @@
+### 03/27
+
+### 03/23
+Added navigation buttons in main scene
+<br />
 ### 03/21 
 Pushed progress to git. Did some research. Helpful link: https://library.vuforia.com/articles/Solution/How-To-Access-and-Modify-Targets-at-Run-Time
 <br />
