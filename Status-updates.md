@@ -1,5 +1,12 @@
+### 04/02
+Successfully made request to the API. Need to deserialize it to get the date field and the QR code ID. With the QR ID I can get the link to the QR and display it in Unity when a new plant is added. I will need to run the new QRs through my python script to change them from RGBA to RGB then add them to the Vuforia database.
+<br />
+### 03/30
+Allow added the ability to recognize multiple image targets.
+<br />
 ### 03/27
-
+Added the other Image targets. 
+<br />
 ### 03/23
 Added navigation buttons in main scene
 <br />
